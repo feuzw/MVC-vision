@@ -1,0 +1,159 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Model files (대용량 ML 모델 파일)
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+*.pickle
+*.safetensors
+*.bin
+*.onnx
+*.pb
+*.tflite
+
+# Dataset files (대용량 데이터셋)
+*.ubyte
+*.gz
+*.zip
+*.tar
+*.tar.gz
+
+# Output files (생성된 결과물)
+app/diffusers/outputs/
+*.jpg
+*.png
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.webp
+
+# 예외: 일부 샘플 이미지는 유지 (필요시)
+!app/opencv/*.jpg
+!app/opencv/*.png
+!app/yolo/*.jpg
+!app/yolo/*.png
+!app/opencv/girl-face.png
+!app/opencv/girl-mosaic.png
+
+# 하지만 detected 폴더의 생성된 이미지는 제외
+app/yolo/detected/
+app/opencv/*-face.png
+app/opencv/*-mosaic.png
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# FastAPI / Uvicorn
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Local development
+local/
+.local/
+
+# Hugging Face cache (선택사항)
+.cache/
+huggingface/
+transformers_cache/
+
+# Weights & Biases (선택사항)
+wandb/
+
